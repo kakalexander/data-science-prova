@@ -1,0 +1,12 @@
+Coluna,Tipo de dado,Valores ausentes,Percentual ausente (%)
+data,datetime64[ns],0,0.0
+mes,object,0,0.0
+uf,object,0,0.0
+municipio,object,0,0.0
+produto,object,0,0.0
+preco,float64,0,0.0
+ipca_pct,float64,0,0.0
+indice_ipca,float64,0,0.0
+fator_marco,float64,0,0.0
+dolar_brl,float64,0,0.0
+preco_real,float64,0,0.0

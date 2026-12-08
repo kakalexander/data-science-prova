@@ -1,0 +1,3 @@
+Integração,Tipo,Antes,Depois,Correspondentes,Sem correspondência,Somente fonte direita,Taxa de correspondência (%),Linhas descartadas,Linhas adicionais
+ANP + IPCA,LEFT,193769,193769,193769,0,18,100.0,0,0
+ANP + IPCA + Dólar,INNER,193769,193769,193769,0,18,100.0,0,0
