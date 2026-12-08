@@ -22,10 +22,8 @@ Arquivos ANP adicionais obtidos no endereço https://www.gov.br/anp/pt-br/centra
 5. Execute os notebooks 01, 02 e 03 em ordem (Restart & Run All). O notebook 02 recria o banco local de saída.
 
 ## Execução no Google Colab
-Abra o notebook 01 e execute todas as células. Quando solicitado, envie o ZIP completo (não apenas o notebook). A primeira célula extrai os dados em /content/projeto-grupo05. Para executar os notebooks 02 e 03 na mesma sessão, use uma célula inicial com `%cd /content/projeto-grupo05` antes da configuração original. Se o Colab iniciar uma sessão separada, faça upload e extração do ZIP nessa sessão também. Os arquivos tratados e o banco já vêm no pacote; para regenerá-los, execute 01, 02 e 03 nessa ordem.
-
-O notebook 01 também gera os gráficos 10–12 e os CSVs de auditoria na pasta de dados tratados.
-
+Abra os notebooks em ordem: 01, 02 e 03. Em cada sessão separada, envie o ZIP completo quando solicitado. O notebook 01 gera os CSVs tratados, o 02 cria o SQLite e o 03 consulta a VIEW e exporta os PNGs. Para reproduzir localmente, siga as instruções acima.
+ 
 ## Resultado
 Entre janeiro e julho, gasolina em Goiás variou +4.0% nominalmente e +0.9% em reais de março; o orçamento deve acompanhar preços locais e inflação, sem presumir efeito do dólar.
 

@@ -1,7 +1,12 @@
 # Pitch — 6 minutos (5 integrantes)
-- Kauan (0:00–1:10): contexto, público (gestores de frota), pergunta e dados ANP. Mostrar slide 1 e 2.
-- Vinicius (1:10–2:20): conflito entre preço nominal e poder de compra; explicar integração e fonte macro, sem código. Slide 3.
-- Hamilton (2:20–3:30): evidência temporal, nominal +4.02% e real +0.90%. Slide 4.
-- Beatriz (3:30–4:40): comparação GO/Brasil e variação relativa; dólar inconclusivo com 3 intervalos. Slides 5 e 6.
-- Vitor (4:40–6:00): recomendações de monitoramento local, revisão do orçamento e ampliação da cobertura; limitações. Slide 7.
-Gravar 5–7 minutos com todos falando, sem código na tela. Subir como vídeo não listado ou Drive acessível e inserir link no README e AVA.
+Guia de ensaio: cada integrante deve adaptar sua fala com as próprias palavras e validar as interpretações em grupo.
+
+| Integrante | Tempo | Slides | Foco |
+|---|---|---|---|
+| Kauan | 0:00–1:10 | 1–2 | Gancho, público e problema do orçamento |
+| Vinicius | 1:10–2:15 | 3–4 | Fontes (até 30 segundos), inflação e evidência nominal/real |
+| Hamilton | 2:15–3:25 | 5–6 | Comparação geográfica e dispersão relativa |
+| Beatriz | 3:25–4:35 | 7 | Câmbio, limites dos quatro meses e implicações |
+| Vitor | 4:35–6:00 | 8 | Recomendações, limitações e chamada à ação |
+
+Todos devem aparecer na câmera e falar. Não mostrar código. Ensaie com cronômetro; grave em 720p ou superior. Publique o vídeo não listado ou com acesso por link e registre no README e AVA.
