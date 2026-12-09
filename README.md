@@ -93,8 +93,8 @@ projeto-grupo05/
     ├── dicionario_dados.md
     ├── diagrama_pipeline.png
     ├── resumo_executivo.pdf
-    ├── pitch_slides.pdf
-    ├── roteiro_pitch.md
+    ├── pitch_slides (1).pdf
+    ├── Roteiro_Pitch_Grupo05.pdf
     └── resultados.json
 ```
 
@@ -236,16 +236,16 @@ Os dados tratados, o banco SQLite e os gráficos são gerados durante a execuç�
 - [Diagrama do pipeline](docs/diagrama_pipeline.png)
 - [Consultas SQL](sql/consultas.sql)
 - [Resumo executivo](docs/resumo_executivo.pdf)
-- [Slides da apresentação](docs/pitch_slides.pdf)
+- [Slides da apresentação](docs/pitch_slides%20%281%29.pdf)
 
 ## 16. Apresentação — Pitch
 
 Apresentação desenvolvida pelos quatro integrantes do Grupo 05, com duração planejada de seis minutos.
 
-**Link do vídeo:** https://drive.google.com/drive/folders/1sYbtDH1Y_wkY2gqSqQdUo1rWluygvM9X?usp=sharing.
+**Link do vídeo:** https://drive.google.com/drive/folders/1sYbtDH1Y_wkY2gqSqQdUo1rWluygvM9X?usp=sharing
 
-- [Slides do pitch](docs/pitch_slides.pdf)
-- [Roteiro da apresentação](docs/roteiro_pitch.md)
+- [Slides do pitch](docs/pitch_slides%20%281%29.pdf)
+- [Roteiro da apresentação](docs/Roteiro_Pitch_Grupo05.pdf)
 
 ---
 
